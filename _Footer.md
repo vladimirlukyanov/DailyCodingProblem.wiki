@@ -1,1 +1,0 @@
-![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/plant1.png?raw=true)
