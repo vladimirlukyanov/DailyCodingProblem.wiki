@@ -1,4 +1,6 @@
 ![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg?raw=true&s=200)
+<img src="https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg" width="200">
+
 
 ***
 
