@@ -1,4 +1,4 @@
-![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg?raw=true)
+![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg?raw=true | width=200)
 
 ***
 
