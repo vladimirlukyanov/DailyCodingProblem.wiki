@@ -1,4 +1,4 @@
-![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg?raw=true =200x)
+<p width="200px">![](https://github.com/vladimirlukyanov/DailyCodingProblem/blob/master/.images/uber.svg?raw=true)</p>
 
 ***
 
