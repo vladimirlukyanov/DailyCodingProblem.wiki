@@ -1,2 +1,2 @@
 # Problems
-* [Problem1](https://github.com/vladimirlukyanov/DailyCodingProblem/wiki/Problem1)
+* [Problem #1](https://github.com/vladimirlukyanov/DailyCodingProblem/wiki/Problem1)
